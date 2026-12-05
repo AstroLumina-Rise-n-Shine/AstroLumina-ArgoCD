@@ -22,7 +22,7 @@
 # PREREQUISITES before the first SYNC: the Doppler operator (it resolves the
 # DopplerSecret CRs), the ghcr image-pull secret created imperatively, the
 # Traefik CRDs for staging/production (IngressRoute, Middleware -- shipped
-# with RKE2), and ARGOCD.md section 0 completed in the Kubernetes repo
+# with RKE2), and the Kubernetes repo ArgoCD prerequisites completed
 # (placeholders out of the live kustomizations, everything pushed) -- ArgoCD
 # syncs exactly what is committed, with no selective-apply step.
 apiVersion: argoproj.io/v1alpha1
